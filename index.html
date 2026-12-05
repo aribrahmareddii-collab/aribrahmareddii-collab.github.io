@@ -3,36 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hari Brahma Reddy – Web Developer</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap">
+<title>Hari Brahma Reddy – Freelance Web Developer &amp; AI Automation for Restaurants</title>
+<meta name="description" content="Freelance web developer building restaurant websites, small business websites, and AI automations. See live demos and contact Hari Brahma Reddy.">
+<meta name="author" content="Hari Brahma Reddy">
+<meta name="theme-color" content="#d6c9ff">
+<link rel="canonical" href="https://aribrahmareddii-collab.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hari Brahma Reddy – Freelance Web Developer">
+<meta property="og:description" content="Restaurant websites, business websites, and AI automations. See live demos.">
+<meta property="og:url" content="https://aribrahmareddii-collab.github.io/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Hari Brahma Reddy","url":"https://aribrahmareddii-collab.github.io/","email":"aribrahmareddii@gmail.com","description":"Freelance web developer building restaurant websites, small business websites, and AI automations.","serviceType":["Restaurant website development","Web development","AI automation"]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@500;700&display=swap">
 <style>
-:root{--ink:#0d1433;--paper:#f2f0ff;--blue:#5b7cff;--sun:#ffcf33;--mute:#a9b0d6;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#d6c9ff;--fg:#14101f;--card:#fff;--lime:#c6ff3d;--pink:#ff7ab8;--sky:#7fd4ff;--on:#14101f;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#17102b;--fg:#f4f1ff;--card:#241a40}}
 *,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--paper);font:400 1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
-main{position:relative;z-index:1}
-section{min-height:100vh;padding:12vh 6vw;display:flex;flex-direction:column;justify-content:center;max-width:1100px}
-h1{font-size:clamp(3rem,10vw,8rem);line-height:.92;margin:0 0 1.5rem;font-weight:800;letter-spacing:-.04em}
-h2{font-size:clamp(1.8rem,4vw,3rem);margin:0 0 2rem;letter-spacing:-.02em}
-p{max-width:60ch;color:var(--mute);margin:0 0 1.5rem}
-.btn{display:inline-block;background:var(--sun);color:var(--ink);padding:.8rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;margin-right:.6rem}
-.btn.alt{background:transparent;color:var(--paper);border:2px solid var(--blue)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.proj{display:grid;gap:1rem}
-.card{background:rgba(20,28,70,.72);border:1px solid rgba(91,124,255,.35);backdrop-filter:blur(8px);padding:1.4rem 1.6rem;border-radius:14px;cursor:pointer;transition:transform .25s,border-color .25s}
-.card:hover,.card:focus-visible{transform:translateX(10px);border-color:var(--sun);outline:none}
-.card h3{margin:0 0 .3rem;font-size:1.4rem}
-.card p{margin:0}
-.tags{display:flex;flex-wrap:wrap;gap:.5rem}
-.tags span{background:rgba(91,124,255,.18);border:1px solid var(--blue);padding:.3rem .9rem;border-radius:999px;font-size:.95rem}
-nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:1rem 6vw}
-nav a{color:var(--paper);text-decoration:none;margin-left:1.2rem;font-weight:700}
-nav a:first-child{margin:0}
-.hint{font-size:.9rem;color:var(--mute)}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:500 1.05rem/1.6 "Work Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3,.logo{font-family:"Archivo Black","Arial Black",sans-serif;font-weight:400;letter-spacing:-.02em;line-height:1.05}
+.wrap{max-width:1050px;margin:0 auto;padding:0 5vw}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:3px solid var(--fg)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:.8rem;padding-bottom:.8rem}
+.logo{color:var(--fg);text-decoration:none;font-size:1.05rem}
+.bar nav a{color:var(--fg);text-decoration:none;font-weight:700;margin-right:1.4rem}
+.bar nav .btn{margin:0;padding:.4rem 1rem;box-shadow:3px 3px 0 var(--fg)}
+.btn{display:inline-block;background:var(--card);color:var(--fg);border:3px solid var(--fg);border-radius:12px;padding:.7rem 1.3rem;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 var(--fg);margin:0 .6rem .9rem 0;transition:transform .12s,box-shadow .12s}
+.btn:hover,.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--fg)}
+.btn.lime{background:var(--lime);color:var(--on)}
+a:focus-visible,.card:focus-visible{outline:4px solid var(--fg);outline-offset:3px}
+.pill{display:inline-flex;gap:.6rem;align-items:center;background:var(--card);border:3px solid var(--fg);border-radius:999px;padding:.3rem 1rem;font-weight:700;font-size:.95rem}
+.pill i{width:.7rem;height:.7rem;border-radius:50%;background:#1fbf4b;animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.25}}
+#top{padding:3.5rem 0 0}
+h1{font-size:clamp(2.6rem,9vw,6.2rem);margin:1.4rem 0}
+.lead{max-width:56ch;font-size:1.15rem;margin:0 0 1.8rem}
+.marq{overflow:hidden;border-block:3px solid var(--fg);background:var(--lime);color:var(--on);padding:.8rem 0;margin:3rem 0}
+.marq div{display:flex;width:max-content;animation:m 24s linear infinite;font:400 1.35rem "Archivo Black","Arial Black",sans-serif}
+.marq span{padding-right:2.5rem}
+@keyframes m{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marq div,.pill i{animation:none}html{scroll-behavior:auto}}
+section.s{padding:2.5rem 0}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin:0 0 1.6rem}
+.grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{border:3px solid var(--fg);border-radius:16px;padding:1.5rem;box-shadow:6px 6px 0 var(--fg);color:var(--on);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--fg)}
+.card.lime{background:var(--lime)}.card.pink{background:var(--pink)}.card.sky{background:var(--sky)}
+.card h3{font-size:1.5rem;margin:0 0 .7rem}
+.card p{margin:0 0 1.1rem}
+.live{display:inline-block;background:var(--on);color:#fff;padding:.35rem .9rem;border-radius:8px;font-weight:700;font-size:.9rem}
+.step{background:var(--card);border:3px solid var(--fg);border-radius:16px;padding:1.4rem;box-shadow:6px 6px 0 var(--fg)}
+.step b{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--lime);color:var(--on);border:3px solid var(--fg);margin-bottom:.8rem;font-family:"Archivo Black",sans-serif;font-weight:400}
+.step h3{font-size:1.25rem;margin:0 0 .4rem}.step p{margin:0}
+.cta{background:var(--fg);color:var(--bg);border-radius:20px;padding:2.2rem;margin-bottom:3rem}
+.cta h2{margin-bottom:.8rem}.cta p{margin:0 0 1.6rem;max-width:50ch}
+.cta .btn{border-color:var(--bg)}
+footer{text-align:center;padding:0 0 2.5rem;font-size:.95rem}
+@media(max-width:600px){.bar nav a:not(.btn){display:none}#top{padding-top:2.2rem}.cta{padding:1.5rem}}
 #m{position:fixed;inset:0;z-index:20;background:rgba(5,8,25,.88);display:none;align-items:center;justify-content:center;padding:4vw}
 #m.on{display:flex}
-#box{background:#fff;color:#1b1b2f;border-radius:16px;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:1.5rem}
+#box{background:#fff;border:3px solid #14101f;color:#1b1b2f;border-radius:16px;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:1.5rem}
 #box h3{margin:0 0 1rem}
 #box button{font:inherit;cursor:pointer;border:0;background:#5b7cff;color:#fff;font-weight:700;border-radius:8px;padding:.45rem .9rem;margin:.2rem .2rem .2rem 0}
 #box button.on{background:#ffcf33;color:#1b1b2f}
@@ -40,89 +71,40 @@ nav a:first-child{margin:0}
 #box .row{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid #eee}
 #box .ok{background:#e6f7ec;padding:.8rem;border-radius:8px;margin-top:.8rem}
 #x{float:right}
-.live{font-size:.85rem;color:var(--sun)}
-@media(max-width:600px){nav a{margin-left:.7rem;font-size:.9rem}}
 </style>
 </head>
 <body>
-<canvas id="bg" aria-hidden="true"></canvas>
-<nav><a href="#top">Hari Brahma Reddy</a><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">Hari Brahma Reddy</a><nav><a href="#work">Work</a><a href="#process">Process</a><a class="btn" href="#contact">Hire me</a></nav></div></header>
 <main>
-<section id="top">
-<h1>I build<br>fast, sturdy<br>websites.</h1>
-<p>Hi, I'm Hari Brahma Reddy, a web developer focused on clean interfaces and reliable code. Move your mouse to tilt the scene.</p>
-<div><a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Hire me</a></div>
-</section>
-<section id="work">
-<h2>Selected work</h2>
-<div class="proj">
-<div class="card" tabindex="0" data-d="shop"><h3>ShopLite – Online store</h3><p>Product catalog with a working cart and total. <span class="live">Open live demo</span></p></div>
-<div class="card" tabindex="0" data-d="book"><h3>BookIt – Appointment booking</h3><p>Pick a time slot and confirm, built for clinics and salons. <span class="live">Open live demo</span></p></div>
-<div class="card" tabindex="0" data-d="cafe"><h3>Brew &amp; Co. – Café website</h3><p>Business site with a filterable menu for local shops. <span class="live">Open live demo</span></p></div>
-</div>
-</section>
-<section id="skills">
-<h2>Skills</h2>
-<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>Three.js</span><span>SQL</span><span>Git</span></div>
-</section>
-<section id="contact">
-<h2>Let's work together</h2>
-<p>Have a project in mind? Send me a message.</p>
-<div><a class="btn" href="mailto:aribrahmareddii@gmail.com">Email me</a></div>
-</section>
+<section id="top"><div class="wrap">
+<p class="pill"><i></i>Available for freelance projects</p>
+<h1>Websites that win you customers.</h1>
+<p class="lead">I'm Hari Brahma Reddy, a web developer. I build websites for restaurants and small businesses, and AI automations that save you time, like instant replies to customer messages. I also set up SEO so customers can find you on Google.</p>
+<a class="btn lime" href="#work">See live demos</a><a class="btn" href="mailto:aribrahmareddii@gmail.com">Email me</a>
+</div></section>
+<div class="marq" aria-hidden="true"><div><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>SQL</span><span>Git</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>SQL</span><span>Git</span></div></div>
+<section class="s" id="work"><div class="wrap">
+<h2>Live demos</h2>
+<div class="grid">
+<div class="card lime" tabindex="0" data-d="ai"><h3>AI order assistant</h3><p>A chatbot that answers customer questions and takes table requests automatically.</p><span class="live">Open live demo</span></div>
+<div class="card pink" tabindex="0" data-d="book"><h3>BookIt: appointment booking</h3><p>Pick a time and confirm. Great for restaurants, clinics, and salons.</p><span class="live">Open live demo</span></div>
+<div class="card sky" tabindex="0" data-d="rest"><h3>Spice Garden: restaurant website</h3><p>Menu customers can filter, timings, and table reservation.</p><span class="live">Open live demo</span></div>
+</div></div></section>
+<section class="s" id="process"><div class="wrap">
+<h2>How we work together</h2>
+<div class="grid">
+<div class="step"><b>1</b><h3>You share your goal</h3><p>Tell me about your business and what the website must do.</p></div>
+<div class="step"><b>2</b><h3>I build a preview</h3><p>You see a working version and tell me what to change.</p></div>
+<div class="step"><b>3</b><h3>We launch online</h3><p>Once you approve, I put your site online with a clean link. It works on phones and laptops.</p></div>
+<div class="step"><b>4</b><h3>Get found on Google</h3><p>I set up SEO so customers searching for your business or your kind of food can find you, and your site climbs higher in Google results.</p></div>
+</div></div></section>
+<section class="s" id="contact"><div class="wrap"><div class="cta">
+<h2>Have a project in mind?</h2>
+<p>Send me a short message about your business and what you need.</p>
+<a class="btn lime" href="mailto:aribrahmareddii@gmail.com">aribrahmareddii@gmail.com</a>
+</div></div></section>
 </main>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script>
-(function(){
-var canvas=document.getElementById('bg');
-if(!window.THREE){return;}
-var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var r=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true});
-r.setPixelRatio(Math.min(devicePixelRatio,2));
-var s=new THREE.Scene();
-var cam=new THREE.PerspectiveCamera(55,1,.1,100);cam.position.z=9;
-var core=new THREE.Mesh(new THREE.IcosahedronGeometry(2.2,1),new THREE.MeshBasicMaterial({color:0x5b7cff,wireframe:true}));
-s.add(core);
-var inner=new THREE.Mesh(new THREE.OctahedronGeometry(1,0),new THREE.MeshBasicMaterial({color:0xffcf33}));
-core.add(inner);
-var orbit=new THREE.Group();s.add(orbit);
-var cols=[0xffcf33,0x5b7cff,0xf2f0ff,0xffcf33,0x5b7cff,0xf2f0ff,0xffcf33];
-var cubes=[];
-for(var i=0;i<cols.length;i++){
- var m=new THREE.Mesh(new THREE.BoxGeometry(.5,.5,.5),new THREE.MeshBasicMaterial({color:cols[i],wireframe:i%2===1}));
- var a=i/cols.length*Math.PI*2;
- m.position.set(Math.cos(a)*4.2,Math.sin(a*2)*.8,Math.sin(a)*4.2);
- orbit.add(m);cubes.push(m);
-}
-var pts=new Float32Array(600*3);
-for(var j=0;j<pts.length;j++)pts[j]=(Math.random()-.5)*40;
-var g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pts,3));
-s.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xa9b0d6,size:.05})));
-var mx=0,my=0,sy=0;
-addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;});
-addEventListener('scroll',function(){sy=scrollY/Math.max(1,document.body.scrollHeight-innerHeight);});
-function size(){r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();}
-addEventListener('resize',size);size();
-var t=0;
-function frame(){
- t+=reduce?0:.01;
- core.rotation.y=t*.5+mx*1.2;core.rotation.x=t*.3+my*1.2;
- inner.rotation.y=-t*2;
- orbit.rotation.y=t*.4+sy*Math.PI*2;
- cubes.forEach(function(c,k){c.rotation.x=t+k;c.rotation.y=t*1.3;});
- var wide=innerWidth>800;
- core.position.x=wide?(2.8-sy*5.6):0;
- core.position.y=wide?0:2.5;
- orbit.position.copy(core.position);
- cam.position.x+=((mx*2)-cam.position.x)*.05;
- cam.position.y+=((-my*2)-cam.position.y)*.05;
- cam.lookAt(0,0,0);
- r.render(s,cam);
- requestAnimationFrame(frame);
-}
-frame();
-})();
-</script>
+<footer>&copy; 2026 Hari Brahma Reddy</footer>
 <div id="m" role="dialog" aria-modal="true"><div id="box"></div></div>
 <script>
 (function(){
@@ -153,7 +135,24 @@ function cafe(){
  ['All','Drinks','Food','Desserts'].forEach(function(c){var x=document.createElement('button');x.textContent=c;if(c==='All')x.className='on';x.onclick=function(){f=c;fl.querySelectorAll('button').forEach(function(y){y.classList.remove('on');});x.classList.add('on');draw();};fl.appendChild(x);});
  draw();
 }
-var F={shop:shop,book:book,cafe:cafe};
+function ai(){
+ var R={'What are your timings?':'We are open every day from 11 AM to 11 PM.','Do you have vegetarian dishes?':'Yes! Paneer Tikka, Veg Biryani and Dal Tadka are our most popular.','Book a table for 4':'Done! A table for 4 is reserved for 8 PM today. A confirmation was sent to your phone.'};
+ open('<h3>AI order assistant</h3><p>A customer chats with the restaurant bot. Tap a question:</p><div id="cl" style="background:#f4f5ff;border-radius:10px;padding:.8rem;min-height:120px"></div><div id="qs"></div><p style="font-size:.85rem">Demo with preset replies. A real version can use AI to answer any question.</p>');
+ var cl=b.querySelector('#cl'),qs=b.querySelector('#qs');
+ function say(t,me){var d=document.createElement('div');d.style.cssText='margin:.4rem 0;padding:.5rem .8rem;border-radius:10px;max-width:85%;'+(me?'background:#5b7cff;color:#fff;margin-left:auto':'background:#fff;border:1px solid #ccd');d.textContent=t;cl.appendChild(d);}
+ say('Hi! How can I help you today?',0);
+ Object.keys(R).forEach(function(q){var x=document.createElement('button');x.textContent=q;x.onclick=function(){say(q,1);setTimeout(function(){say(R[q],0);},500);};qs.appendChild(x);});
+}
+function rest(){
+ var M=[['Chicken 65','Starters','₹180','N'],['Paneer Tikka','Starters','₹160','V'],['Veg Biryani','Mains','₹200','V'],['Chicken Biryani','Mains','₹240','N'],['Dal Tadka','Mains','₹140','V'],['Gulab Jamun','Desserts','₹80','V']],f='All';
+ open('<h3>Spice Garden</h3><p>Open daily 11 AM to 11 PM</p><div id="fl"></div><div id="ml"></div><button id="rv">Reserve a table</button><div id="o"></div>');
+ var fl=b.querySelector('#fl'),ml=b.querySelector('#ml');
+ function draw(){ml.innerHTML='';M.forEach(function(i){if(f==='All'||i[1]===f){ml.innerHTML+='<div class="row"><span>'+i[0]+' ('+(i[3]==='V'?'Veg':'Non-veg')+')</span><b>'+i[2]+'</b></div>';}});}
+ ['All','Starters','Mains','Desserts'].forEach(function(c){var x=document.createElement('button');x.textContent=c;if(c==='All')x.className='on';x.onclick=function(){f=c;fl.querySelectorAll('button').forEach(function(y){y.classList.remove('on');});x.classList.add('on');draw();};fl.appendChild(x);});
+ draw();
+ b.querySelector('#rv').onclick=function(){var o=b.querySelector('#o');o.className='ok';o.textContent='Table request sent! The restaurant will call to confirm.';};
+}
+var F={ai:ai,book:book,rest:rest};
 document.querySelectorAll('[data-d]').forEach(function(c){c.onclick=function(){F[c.dataset.d]();};});
 })();
 </script>
